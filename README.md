@@ -1,33 +1,55 @@
-# AI Lead Radar для WordPress
+# AI Lead Radar | AI Chatbot for WordPress & WooCommerce
 
-AI-чат для сайта WordPress: отвечает на вопросы посетителей и помогает собирать заявки. Для работы чата нужно подключить сервис AI Lead Radar в настройках плагина.
+**Answer shoppers’ questions and capture leads, even when you’re offline.**
 
-**[Скачать плагин: GitHub Releases](../../releases)** · **[Сообщить о проблеме](../../issues)** · [English](#english)
+AI Lead Radar adds an AI chat widget to your WordPress site. Help visitors find the right product, get answers about your services, and leave their contact details. Receive qualified inquiries in Telegram so you can follow up without checking another inbox.
 
-## Установка
+**[Download the plugin](../../releases)** · [Report a problem](../../issues) · [Читать по-русски](#русский)
 
-Требования: WordPress 6.0+ и PHP 7.4+.
+- **Answers based on your site.** Sync published pages and WooCommerce products so your chat can answer questions about what you actually offer.
+- **Leads in Telegram.** Get qualified inquiries where your team can see and respond to them.
+- **Try it on your site.** Connect the AI Lead Radar service in WordPress to start a free trial. Plugin updates are available regardless of plan.
 
-1. Откройте **Releases** и скачайте `ai-lead-radar-X.Y.Z.zip` из раздела **Assets** последнего стабильного выпуска. Архивы **Source code** не подходят для установки. Если релизов пока нет, готовый ZIP ещё не опубликован.
-2. В админке WordPress откройте **Плагины → Добавить новый → Загрузить плагин**. Выберите ZIP, установите и активируйте плагин.
-3. Откройте **Настройки → AI Lead Radar** и нажмите **Подключить в один клик**.
+## Install and connect
 
-## Обновления
+Requires **WordPress 6.0+** and **PHP 7.4+**.
 
-Версии с поддержкой GitHub Releases обновляются через **Консоль → Обновления**. Тариф, аккаунт GitHub и токен не нужны; плагин проверяет подпись пакета перед установкой. Если у вас установлена версия со старым каналом обновлений, один раз загрузите актуальный подписанный ZIP и подтвердите замену плагина. Дальше ZIP вручную скачивать не нужно.
+1. In [Releases](../../releases), download `ai-lead-radar-X.Y.Z.zip` from **Assets** in the latest stable release. The **Source code** archives are not installable plugin packages. If no release is listed, the first ZIP has not been published yet.
+2. In WordPress, open **Plugins → Add New → Upload Plugin**. Upload the ZIP, install it and activate the plugin.
+3. Open **Settings → AI Lead Radar** and choose the one-click connection option. The chat requires a connection to the AI Lead Radar service.
 
-## Поддержка
+## Updates and support
 
-В обращении укажите версии плагина, WordPress и PHP, ожидаемый результат и шаги воспроизведения. Не публикуйте ключи, пароли, персональные данные, логи с секретами или описание уязвимости в открытом Issue.
+Use **Dashboard → Updates** to get new versions. No paid plan, GitHub account or token is required. The plugin verifies the ZIP signature before installation. If your installed version still uses the old update channel, upload the current signed ZIP once and confirm the replacement.
 
-Этот репозиторий предназначен для выпусков WordPress-плагина, а не для исходного кода сервиса. Плагин распространяется по лицензии GPL v2 или новее.
+When [reporting a problem](../../issues), include your plugin, WordPress and PHP versions, what you expected and how to reproduce the issue. Do not post tokens, passwords, personal data, or security vulnerability details in a public issue.
 
-## English
+This repository distributes plugin releases, not the AI Lead Radar service source code. The plugin is licensed under GPL v2 or later.
 
-AI Lead Radar adds an AI chat widget to WordPress to answer visitor questions and help capture leads. Connect the AI Lead Radar service in the plugin settings to enable the chat.
+## Русский
 
-1. Download `ai-lead-radar-X.Y.Z.zip` under **Assets** in the latest stable [release](../../releases), not **Source code**. If no release is listed, the first ZIP has not been published yet.
-2. In WordPress 6.0+ with PHP 7.4+, go to **Plugins → Add New → Upload Plugin**, install the ZIP and activate the plugin.
-3. Open **Settings → AI Lead Radar** and select the one-click connection option.
+**Отвечайте на вопросы покупателей и собирайте заявки, даже когда вы не онлайн.**
 
-Updates are available through **Dashboard → Updates**. No paid plan, GitHub account, or token is required. If your installed version still uses the old update channel, upload the current signed ZIP once to switch channels. For help, [open an issue](../../issues) without including secrets or personal data.
+AI Lead Radar добавляет ИИ-чат на сайт WordPress или в магазин WooCommerce. Чат помогает посетителям выбрать товар, узнать об услугах и оставить контакты. Заинтересованные обращения приходят в Telegram, чтобы вы могли быстро связаться с клиентом.
+
+**[Скачать плагин](../../releases)** · [Сообщить о проблеме](../../issues)
+
+- **Ответы на основе вашего сайта.** Подключите опубликованные страницы и товары WooCommerce, чтобы чат опирался на ваши материалы.
+- **Заявки в Telegram.** Получайте обращения там, где вашей команде удобно на них отвечать.
+- **Пробный период.** Подключите сервис AI Lead Radar из WordPress и опробуйте чат на своём сайте. Обновления плагина доступны на любом тарифе.
+
+### Установка и подключение
+
+Требуются **WordPress 6.0+** и **PHP 7.4+**.
+
+1. Откройте [Releases](../../releases) и скачайте `ai-lead-radar-X.Y.Z.zip` из раздела **Assets** последнего стабильного выпуска. Архивы **Source code** не подходят. Если релизов пока нет, первый ZIP ещё не опубликован.
+2. В WordPress откройте **Плагины → Добавить новый → Загрузить плагин**. Загрузите ZIP, установите и активируйте плагин.
+3. Откройте **Настройки → AI Lead Radar** и нажмите **Подключить в один клик**. Для работы чата нужно подключение к сервису AI Lead Radar.
+
+### Обновления и поддержка
+
+Новые версии доступны в **Консоль → Обновления**. Платный тариф, аккаунт GitHub и токен не нужны. Перед установкой плагин проверяет подпись ZIP. Если у вас версия со старым каналом обновлений, один раз загрузите актуальный подписанный ZIP и подтвердите замену.
+
+Если что-то не работает, [создайте обращение](../../issues) и укажите версии плагина, WordPress и PHP, ожидаемый результат и шаги воспроизведения. Не публикуйте токены, пароли, персональные данные и подробности уязвимостей в открытых обращениях.
+
+Здесь публикуются релизы плагина, а не исходный код сервиса AI Lead Radar. Плагин распространяется по лицензии GPL v2 или новее.
